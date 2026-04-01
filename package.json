@@ -1,0 +1,20 @@
+{
+  "name": "plate",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Home orchestration platform for smart devices, screens, hosts, and NAS workflows.",
+  "packageManager": "npm@10.9.7",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run build --workspace @plate/shared && npm run dev --workspace @plate/web-admin",
+    "dev:api": "npm run build --workspace @plate/shared && npm run dev --workspace @plate/api",
+    "build": "npm run build --workspace @plate/shared && npm run build --workspace @plate/api && npm run build --workspace @plate/web-admin",
+    "check": "npm run check --workspace @plate/shared && npm run check --workspace @plate/api && npm run check --workspace @plate/web-admin",
+    "start": "npm run build && npm run start --workspace @plate/api",
+    "lint": "echo \"Add lint tasks per app.\"",
+    "test": "echo \"Add tests per app/package.\""
+  }
+}

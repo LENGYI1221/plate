@@ -1,0 +1,135 @@
+{
+  "homes": [
+    {
+      "id": "home-main",
+      "name": "Primary Home",
+      "status": "online",
+      "timezone": "Asia/Shanghai"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room-living-room",
+      "homeId": "home-main",
+      "name": "Living Room",
+      "status": "online"
+    },
+    {
+      "id": "room-office",
+      "homeId": "home-main",
+      "name": "Office",
+      "status": "online"
+    },
+    {
+      "id": "room-entry",
+      "homeId": "home-main",
+      "name": "Entry",
+      "status": "online"
+    },
+    {
+      "id": "room-bedroom",
+      "homeId": "home-main",
+      "name": "Bedroom",
+      "status": "online"
+    }
+  ],
+  "screens": [
+    {
+      "id": "screen-living-room-tv",
+      "name": "Living Room TV",
+      "roomId": "room-living-room",
+      "status": "online",
+      "endpointType": "tv-box",
+      "supportedModes": [
+        "dashboard",
+        "stream",
+        "host-source"
+      ]
+    },
+    {
+      "id": "screen-office-monitor-a",
+      "name": "Office Monitor A",
+      "roomId": "room-office",
+      "status": "online",
+      "endpointType": "mini-pc",
+      "supportedModes": [
+        "dashboard",
+        "browser",
+        "host-source"
+      ]
+    }
+  ],
+  "hosts": [
+    {
+      "id": "host-office-main",
+      "name": "Office Main Workstation",
+      "roomId": "room-office",
+      "status": "online",
+      "role": "workstation",
+      "signalOutputs": [
+        "hdmi-a",
+        "displayport-1"
+      ]
+    },
+    {
+      "id": "host-media-htpc",
+      "name": "Media HTPC",
+      "roomId": "room-living-room",
+      "status": "online",
+      "role": "media",
+      "signalOutputs": [
+        "hdmi-main"
+      ]
+    }
+  ],
+  "devices": [
+    {
+      "id": "device-entry-motion",
+      "name": "Entry Motion Sensor",
+      "roomId": "room-entry",
+      "category": "sensor",
+      "protocol": "zigbee",
+      "status": "online",
+      "capabilities": [
+        "motion",
+        "battery"
+      ]
+    },
+    {
+      "id": "device-living-ac",
+      "name": "Living Room AC",
+      "roomId": "room-living-room",
+      "category": "hvac",
+      "protocol": "wifi",
+      "status": "online",
+      "capabilities": [
+        "power",
+        "temperature",
+        "mode"
+      ]
+    }
+  ],
+  "nasNodes": [
+    {
+      "id": "nas-primary",
+      "name": "Primary NAS",
+      "status": "online",
+      "role": "primary",
+      "mounts": [
+        "/media",
+        "/recordings",
+        "/shared"
+      ]
+    },
+    {
+      "id": "nas-backup",
+      "name": "Backup NAS",
+      "status": "online",
+      "role": "backup",
+      "mounts": [
+        "/backups",
+        "/archive"
+      ]
+    }
+  ]
+}
